@@ -170,7 +170,7 @@ export default function HomeScreen() {
           </Text>
           <TouchableOpacity 
             style={styles.arButton}
-            onPress={() => router.push('/ar-tryon')}
+            onPress={() => router.push('/artryon')}
           >
             <Text style={styles.arButtonText}>Start AR Experience</Text>
           </TouchableOpacity>
@@ -184,7 +184,7 @@ export default function HomeScreen() {
               <TouchableOpacity
                 key={category.name}
                 style={styles.categoryCard}
-                onPress={() => router.push(`/category/${category.name}`)}
+                onPress={() => router.push(`/`)}
               >
                 <Image
                   source={{ uri: category.image }}
@@ -215,7 +215,7 @@ export default function HomeScreen() {
               <TouchableOpacity
                 key={product.id}
                 style={styles.productCard}
-                onPress={() => router.push(`/product/${product.id}`)}
+                onPress={() => router.push(`/`)}
               >
                 <Image
                   source={{ uri: product.image }}
@@ -233,7 +233,7 @@ export default function HomeScreen() {
                     <Text style={styles.productPrice}>${product.price}</Text>
                     <TouchableOpacity 
                       style={styles.tryOnButton}
-                      onPress={() => router.push('/ar-tryon')}
+                      onPress={() => router.push('/artryon')}
                     >
                       <Text style={styles.tryOnText}>Try On</Text>
                     </TouchableOpacity>
@@ -294,7 +294,7 @@ export default function HomeScreen() {
           <Text style={styles.navText}>Shop</Text>
         </TouchableOpacity>
         
-        <TouchableOpacity style={styles.navItem} onPress={() => router.push('/ar-tryon')}>
+        <TouchableOpacity style={styles.navItem} onPress={() => router.push('/artryon')}>
           <View style={styles.arNavButton}>
             <Text style={styles.arNavIcon}>📱</Text>
           </View>
